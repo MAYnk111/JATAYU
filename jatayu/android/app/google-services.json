@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "918663162908",
+    "project_id": "jatayu-f65b3",
+    "storage_bucket": "jatayu-f65b3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:918663162908:android:47e10953d6a798c5b203d9",
+        "android_client_info": {
+          "package_name": "com.example.jeev_pulse"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBfRBHTxJrVM_cV6RjY9bIJCgd9aUWraTA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
